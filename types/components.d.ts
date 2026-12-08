@@ -14,6 +14,9 @@ declare namespace ComponentsPropsNamespace {
     stacks?: string[];
     siteUrl?: string | null;
     githubUrl?: string;
+    tutorialUrl?: string;
+    highlights?: string[];
+    featured?: boolean;
     video?: string;
   };
 

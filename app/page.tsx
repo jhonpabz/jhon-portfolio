@@ -32,8 +32,8 @@ export default function Home() {
   <section id="experience" className="experience-section section-shell"><div className="section-heading"><div><p className="eyebrow">02 / THE JOURNEY</p><h2>Experience that<br/><span className="muted">moves things forward.</span></h2></div><a className="text-link" href="/Jhon_Cesar_Pablo_CV.pdf" download>Full CV <ArrowUpRight size={18}/></a></div><div className="experience-list">{experienceData.map((exp,i)=><article className="experience-row" key={exp.workPeriod}><div className="experience-date"><span className="row-number">0{i+1}</span>{exp.workPeriod}</div><div><h3>{exp.siteUrl?<a href={exp.siteUrl} target="_blank" rel="noreferrer">{exp.title} <ArrowUpRight size={18}/></a>:exp.title}</h3><p>{exp.description}</p><div className="tags">{exp.stacks.map(s=><span key={s}>{s}</span>)}</div></div></article>)}</div></section>
   <section id="projects" className="projects-section section-shell"><div className="section-heading"><div><p className="eyebrow">03 / SELECTED WORK</p><h2>Real challenges.<br/><span className="muted">Thoughtful solutions.</span></h2></div><p>A selection of platforms, products,<br/>and experiments I’ve helped bring to life.</p></div>
     {[
-      { id: 'work-projects', label: 'WORK PROJECT HIGHLIGHTS', projects: projectsData.slice(0, 4), compact: false },
-      { id: 'personal-projects', label: 'PERSONAL/SIDE PROJECT', projects: projectsData.slice(4), compact: true },
+      { id: 'work-projects', label: 'WORK PROJECT HIGHLIGHTS', projects: projectsData.slice(0, 5), compact: false },
+      { id: 'personal-projects', label: 'PERSONAL/SIDE PROJECT', projects: projectsData.slice(5), compact: true },
     ].map(category => (
       <section key={category.id} className="project-category" aria-labelledby={category.id}>
         <h3 id={category.id} className="project-category-heading">{category.label}</h3>
@@ -48,6 +48,9 @@ export default function Home() {
               stacks={project.stacks}
               siteUrl={project.siteUrl}
               githubUrl={project.githubUrl}
+              tutorialUrl={project.tutorialUrl}
+              highlights={project.highlights}
+              featured={project.featured}
               video={project.video}
             />
           ))}

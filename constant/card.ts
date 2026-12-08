@@ -9,6 +9,52 @@ import FirstPortfolio from "@/assets/project-first-portfolio.jpg";
 
 export const projectsData: Projects[] = [
   {
+    id: 9,
+    title: "Chat Support",
+    description:
+      "A real-time customer support platform, rebuilt from a legacy PHP chat system. Visitors chat from any website, and support teams reply, route and review every conversation from one workspace. I built it end to end: interface, API, database and Docker deployment.",
+    highlights: [
+      "Live inbox with presence, typing indicators, read receipts and automatic agent assignment",
+      "Two-way chat translation in English, Chinese and Portuguese, using a self-hosted engine",
+      "Embeddable website widget, knowledge base and keyword-based auto-replies",
+      "Runs on Docker Compose: web, API, worker, PostgreSQL, Redis and translation containers",
+      "Load-tested locally with 1,000 visitors and 50 agents for 15 minutes with zero errors",
+    ],
+    images: [
+      { src: "/projects/chat-support/1.png", alt: "Chat Support inbox with a Portuguese conversation translated to English for the agent" },
+      { src: "/projects/chat-support/2.png", alt: "Chat widget embedded in an online store, answering a shipping question automatically" },
+      { src: "/projects/chat-support/3.png", alt: "Support dashboard with open conversations, agents online and response times" },
+      { src: "/projects/chat-support/4.png", alt: "Visitor chat on mobile in English, Portuguese and Chinese" },
+      { src: "/projects/chat-support/5.png", alt: "Chat Support inbox in dark mode" },
+      { src: "/projects/chat-support/6.png", alt: "Agent management with roles, availability and workload" },
+      { src: "/projects/chat-support/7.png", alt: "Auto-reply rules with keywords and answers in three languages" },
+      { src: "/projects/chat-support/8.png", alt: "Knowledge base articles grouped by category" },
+      { src: "/projects/chat-support/9.png", alt: "Reports with daily conversation volume and median first response" },
+      { src: "/projects/chat-support/10.png", alt: "Chat window settings with a live preview of the branded widget" },
+    ],
+    stacks: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Zustand",
+      "TanStack Query",
+      "Node.js",
+      "Express",
+      "Socket.IO",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "Docker Compose",
+      "Nginx",
+      "LibreTranslate",
+      "Vitest",
+      "Playwright",
+    ],
+    tutorialUrl: "https://chat-support-tutorial.vercel.app/",
+    featured: true,
+  },
+  {
     id: 6,
     title: "Web Admin",
     description:
