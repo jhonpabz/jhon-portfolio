@@ -8,6 +8,9 @@ declare type Projects = {
   stacks: string[];
   siteUrl?: string;
   githubUrl?: string;
+  tutorialUrl?: string;
+  highlights?: string[];
+  featured?: boolean;
 };
 
 declare type Experience = {
